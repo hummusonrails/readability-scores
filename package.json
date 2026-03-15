@@ -1,0 +1,34 @@
+{
+  "name": "readability-scores",
+  "version": "1.0.0",
+  "description": "Calculate Flesch Reading Ease and Flesch-Kincaid Grade Level scores for any text. For all 6 formulas + keyword analysis, see the TextAnalytics API on RapidAPI.",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": "./index.mjs",
+  "scripts": {
+    "test": "node --input-type=module <<< \"import { readability } from './index.mjs'; console.log(readability('The quick brown fox jumps over the lazy dog. It was a sunny day.'));\""
+  },
+  "keywords": [
+    "readability",
+    "flesch-kincaid",
+    "flesch",
+    "text-analysis",
+    "nlp",
+    "reading-level",
+    "grade-level"
+  ],
+  "author": "Ben Greenberg (https://github.com/hummusonrails)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hummusonrails/readability-scores.git"
+  },
+  "homepage": "https://github.com/hummusonrails/readability-scores#readme",
+  "funding": {
+    "type": "other",
+    "url": "https://rapidapi.com/hummusonrails/api/textanalytics"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
